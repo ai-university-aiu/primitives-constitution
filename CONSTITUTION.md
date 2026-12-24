@@ -80,6 +80,24 @@ The roster is the list of tools that belong to the family. A tool is on the rost
 
 ◦ deidentification_utility_diff, repository deidentification-utility-diff, admitted 2026-12-24.
 
+• Also admitted on 2026-12-24, as the fourth wave:
+
+◦ lab_exercise_grader, repository lab-exercise-grader, admitted 2026-12-24.
+
+◦ media_dataset_verifier, repository media-dataset-verifier, admitted 2026-12-24.
+
+◦ proxy_feature_scan, repository proxy-feature-scan, admitted 2026-12-24.
+
+◦ training_provenance_verifier, repository training-provenance-verifier, admitted 2026-12-24.
+
+◦ pipeline_trust_boundary_map, repository pipeline-trust-boundary-map, admitted 2026-12-24.
+
+◦ run_cost_ceiling_checker, repository run-cost-ceiling-checker, admitted 2026-12-24.
+
+◦ unanswerable_probe_builder, repository unanswerable-probe-builder, admitted 2026-12-24.
+
+◦ name_drift_ledger, repository name-drift-ledger, admitted 2026-12-24.
+
 • Tools that have only been proposed, such as those in the proposals document AIE_tools_proposals.txt, are not part of the family and are not governed as built tools until the Owner admits them.
 
 • When the Owner admits a tool, the change log records its whole-word name, its repository name, and the date, and the roster above is updated in the same change.
@@ -555,5 +573,7 @@ CHANGE LOG
 • 2026-12-24. The Owner, D. R. Dison, asked for the next wave, and eight more tools were admitted to the family: accelerator_cost_planner (repository accelerator-cost-planner), conversion_equivalence_gate (repository conversion-equivalence-gate), metric_recompute_verifier (repository metric-recompute-verifier), distributed_training_config_checker (repository distributed-training-config-checker), emissions_report_verifier (repository emissions-report-verifier), fairness_lens_gate (repository fairness-lens-gate), sensitive_column_coverage_gate (repository sensitive-column-coverage-gate), deidentification_utility_diff (repository deidentification-utility-diff).
 
 • 2026-12-24: One master copy. The Owner, D. R. Dison, decided that the constitution is kept in one place, the repository primitives-constitution, and that each repository of the family links to it instead of carrying a full copy.
+
+• 2026-12-24. The Owner, D. R. Dison, asked for the next wave, and eight more tools were admitted to the family: lab_exercise_grader (repository lab-exercise-grader), media_dataset_verifier (repository media-dataset-verifier), proxy_feature_scan (repository proxy-feature-scan), training_provenance_verifier (repository training-provenance-verifier), pipeline_trust_boundary_map (repository pipeline-trust-boundary-map), run_cost_ceiling_checker (repository run-cost-ceiling-checker), unanswerable_probe_builder (repository unanswerable-probe-builder), name_drift_ledger (repository name-drift-ledger).
 
 END OF CONSTITUTION OF THE PRIMITIVES
