@@ -98,6 +98,60 @@ The roster is the list of tools that belong to the family. A tool is on the rost
 
 ◦ name_drift_ledger, repository name-drift-ledger, admitted 2026-12-24.
 
+• Demoted on 2026-12-24: these tools failed a second test of their worth, and their repositories are archived, which means read-only. They remain on the record above but are not developed further:
+
+◦ media_dataset_verifier.
+
+◦ deidentification_utility_diff.
+
+◦ effective_config_auditor.
+
+◦ portability_lockin_scanner.
+
+◦ threshold_justification_register.
+
+◦ update_payload_inspector.
+
+◦ accelerator_cost_planner.
+
+◦ distributed_training_config_checker.
+
+◦ name_drift_ledger.
+
+◦ search_run_receipt.
+
+◦ sensitive_column_coverage_gate.
+
+◦ skew_guard_graph.
+
+◦ test_set_access_ledger.
+
+◦ training_provenance_verifier.
+
+◦ fairness_lens_gate.
+
+◦ feature_lineage_skew_ledger.
+
+◦ lab_exercise_grader.
+
+◦ run_cost_ceiling_checker.
+
+◦ canonical_transform_atlas.
+
+◦ emissions_report_verifier.
+
+◦ reference_coverage_probe.
+
+◦ retrain_obligation_attestor.
+
+◦ rollback_readiness_checker.
+
+◦ transform_parity_graph.
+
+◦ degradation_triage_tree.
+
+◦ pipeline_trust_boundary_map.
+
 • Tools that have only been proposed, such as those in the proposals document AIE_tools_proposals.txt, are not part of the family and are not governed as built tools until the Owner admits them.
 
 • When the Owner admits a tool, the change log records its whole-word name, its repository name, and the date, and the roster above is updated in the same change.
@@ -575,5 +629,7 @@ CHANGE LOG
 • 2026-12-24: One master copy. The Owner, D. R. Dison, decided that the constitution is kept in one place, the repository primitives-constitution, and that each repository of the family links to it instead of carrying a full copy.
 
 • 2026-12-24. The Owner, D. R. Dison, asked for the next wave, and eight more tools were admitted to the family: lab_exercise_grader (repository lab-exercise-grader), media_dataset_verifier (repository media-dataset-verifier), proxy_feature_scan (repository proxy-feature-scan), training_provenance_verifier (repository training-provenance-verifier), pipeline_trust_boundary_map (repository pipeline-trust-boundary-map), run_cost_ceiling_checker (repository run-cost-ceiling-checker), unanswerable_probe_builder (repository unanswerable-probe-builder), name_drift_ledger (repository name-drift-ledger).
+
+• 2026-12-24: Demotion. The Owner, D. R. Dison, had all 37 built tools tested again and approved archiving the repositories of the 26 that did not pass. The roster lists them by name.
 
 END OF CONSTITUTION OF THE PRIMITIVES
